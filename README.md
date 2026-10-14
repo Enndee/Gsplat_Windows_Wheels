@@ -1,5 +1,9 @@
 # gsplat
 
+## Windows CUDA wheels
+
+This repository provides unofficial prebuilt Windows wheels for selected Python/PyTorch/CUDA combinations. See [WHEELS.md](WHEELS.md) for the compatibility matrix, checksums, installation instructions, and release downloads.
+
 [![Core Tests.](https://github.com/nerfstudio-project/gsplat/actions/workflows/core_tests.yml/badge.svg?branch=main)](https://github.com/nerfstudio-project/gsplat/actions/workflows/core_tests.yml)
 [![Docs](https://github.com/nerfstudio-project/gsplat/actions/workflows/doc.yml/badge.svg?branch=main)](https://github.com/nerfstudio-project/gsplat/actions/workflows/doc.yml)
 
